@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Factory Library</title>
+
+</head>
+<body>
+  <header>
+    <h1>Factory Function</h1>
+  </header>
+
+  <main>
+    <!-- Formulário -->
+    <form id="bookForm">
+      <h2>Adicionar Livro</h2>
+      <label for="title">Título:</label>
+      <input type="text" id="title" required>
+
+      <label for="author">Autor:</label>
+      <input type="text" id="author" required>
+
+      <label for="pages">Número de Páginas:</label>
+      <input type="number" id="pages" required>
+
+      <label for="read">Já foi lido?</label>
+      <select id="read">
+        <option value="sim">Sim</option>
+        <option value="nao">Não</option>
+      </select>
+
+      <button type="submit">Adicionar à Biblioteca</button>
+    </form>
+
+    <!-- Área da biblioteca -->
+    <div class="library" id="library"></div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Make by Alirio Dnis</p>
+  </footer>
+
+<script src="index.Js"></script>  
+</body>
+</html>
