@@ -1,4 +1,4 @@
-# Factory Library
+# Constructor Object Library
 
 Uma aplicação simples para gerenciar uma biblioteca de livros utilizando **HTML, CSS e JavaScript** com o conceito de **Factory Functions**.  
 O projeto permite adicionar livros através de um formulário e exibi-los dinamicamente na tela em forma de cards.
